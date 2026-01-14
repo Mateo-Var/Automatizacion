@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.winplay.NavegacionVODTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 65.24 s -- in com.winplay.NavegacionVODTest

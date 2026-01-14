@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="WinPlay Suite" verbose="1" preserve-order="true">
+    <test name="App Tests">
+        <classes>
+            <class name="com.winplay.LoginTest"/>
+            <class name="com.winplay.NavegacionTest"/>
+            <class name="com.winplay.NavegacionVODTest"/>
+            <class name="com.winplay.CerrarSesionTest"/>
+        </classes>
+    </test>
+</suite>
